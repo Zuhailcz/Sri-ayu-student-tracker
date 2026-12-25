@@ -1,0 +1,333 @@
+{
+  "manifest_version": 1,
+  "title": "Eksport Portal Sri Ayu — Student Progress Tracker",
+  "source_url": "https://sri-ayu-progress.zuhailc15.chatgpt.site/",
+  "capture_date": "2026-12-25",
+  "capture_date_display": "25 Disember 2026",
+  "timezone": "Asia/Kuala_Lumpur",
+  "utc_offset": "+08:00",
+  "capture_time": null,
+  "entrypoint": {
+    "path": "index.html",
+    "bytes": 3355822,
+    "sha256": "5ff29f363966cbde52dcd5caab6e0074ef8e76c8ba058dcefb6080c04dda7e01",
+    "status": "Binaan akhir siap; integriti data/aset, kebergantungan luar talian dan QA interaktif lulus"
+  },
+  "source_scope": "HTML/CSS/JavaScript awam, aset yang dirujuk, DEMO, katalog penilaian, jadual mingguan",
+  "authenticated_database_obtained": false,
+  "authenticated_session_included": false,
+  "legacy_library_data_included": false,
+  "modules": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard"
+    },
+    {
+      "id": "students",
+      "label": "Pelajar"
+    },
+    {
+      "id": "cu",
+      "label": "Unit Kompetensi"
+    },
+    {
+      "id": "results",
+      "label": "Penilaian"
+    },
+    {
+      "id": "attendance",
+      "label": "Kehadiran"
+    },
+    {
+      "id": "schedule",
+      "label": "Jadual Latihan"
+    },
+    {
+      "id": "notes",
+      "label": "Catatan & Tindakan"
+    },
+    {
+      "id": "messages",
+      "label": "Mesej"
+    },
+    {
+      "id": "inventory",
+      "label": "Stok Bengkel"
+    },
+    {
+      "id": "settings",
+      "label": "Tetapan & Akses"
+    }
+  ],
+  "data": {
+    "demo": {
+      "path": "source/DEMO.json",
+      "counts": {
+        "students": 11,
+        "cus": 7,
+        "results": 44,
+        "attendance": 11,
+        "notes": 2,
+        "plans": 1,
+        "skills": 0,
+        "messages": 0,
+        "links": 0,
+        "acks": 0,
+        "audit": 0
+      },
+      "student_batch_counts": {
+        "Batch 1": 8,
+        "Batch 2": 3
+      },
+      "result_status_counts": {
+        "published": 40,
+        "draft": 4
+      },
+      "legacy_attendance_status_counts": {
+        "Hadir": 9,
+        "Tidak Hadir": 1,
+        "Lewat": 1
+      },
+      "cu_hours_total": 800,
+      "settings": {
+        "start": "",
+        "hoursConfirmed": false
+      },
+      "demo_flag": true
+    },
+    "assessment_catalog": {
+      "path": "source/assessmentCatalog.json",
+      "units": 7,
+      "work_activities": 24,
+      "items": 60,
+      "item_type_counts": {
+        "Kertas Tugasan": 32,
+        "Kuiz": 7,
+        "Penilaian Pengetahuan": 7,
+        "Penilaian Prestasi": 7,
+        "Kertas Kerja": 7
+      },
+      "per_cu": {
+        "CU01": {
+          "work_activities": 3,
+          "items": 7
+        },
+        "CU02": {
+          "work_activities": 3,
+          "items": 10
+        },
+        "CU03": {
+          "work_activities": 3,
+          "items": 7
+        },
+        "CU04": {
+          "work_activities": 4,
+          "items": 8
+        },
+        "CU05": {
+          "work_activities": 3,
+          "items": 9
+        },
+        "CU06": {
+          "work_activities": 5,
+          "items": 11
+        },
+        "CU07": {
+          "work_activities": 3,
+          "items": 8
+        }
+      }
+    },
+    "weekly_schedule": {
+      "path": "source/WEEKLY_SCHEDULE.json",
+      "weeks": 38,
+      "days": 190,
+      "sessions": 380
+    },
+    "collections_absent_from_demo": [
+      "attendance_slots",
+      "inventory_items",
+      "stock_movements",
+      "purchase_orders",
+      "staff",
+      "access_requests",
+      "archived_students",
+      "paper_evidence"
+    ],
+    "legacy_attendance_distinct_from_slots": true
+  },
+  "notes": [
+    "Data contoh eksport Library lama berbeza dan tidak digunakan.",
+    "Tiada rekod direka bagi koleksi yang kosong atau tiada.",
+    "API autentikasi /api/state tidak dieksport; tiada pangkalan data sebenar diperoleh.",
+    "Sumber asal menghalang simpanan dalam mod demo.",
+    "Paparan asal membezakan 11 rekod kehadiran lama daripada attendance_slots.",
+    "Jumlah jadual 1,520 jam berbeza label 1,480 jam; CA 40 jam dalam kehadiran berbeza CA 80 jam dalam jadual; perbezaan sumber dikekalkan."
+  ],
+  "music_audio_found": false,
+  "source_files": [
+    {
+      "path": "source/portal_public_original.html",
+      "bytes": 214344,
+      "sha256": "ca6a1b322a876bb3d2890bedcb43b76d2fa3c85b4adcaca85f8b4e00cdbcc350"
+    },
+    {
+      "path": "source/inline_script_0.js",
+      "bytes": 183620,
+      "sha256": "dfd570eeafaec8ff132e2a66700eea10e2f72bb97258c8f199de4b6920dff4f4"
+    },
+    {
+      "path": "source/DEMO.json",
+      "bytes": 16230,
+      "sha256": "95631326154ba580a893fac19a67e01f51a65517e2611c15efa0068eb6791951"
+    },
+    {
+      "path": "source/assessmentCatalog.json",
+      "bytes": 12211,
+      "sha256": "a368e87d74374efc3edf7e39cf036a1b819c38c706783a18b805925a6b75683a"
+    },
+    {
+      "path": "source/WEEKLY_SCHEDULE.json",
+      "bytes": 57089,
+      "sha256": "498fe6ad037964df5b1c47880fcf76883d075831089235946f9cede9f47f3e2c"
+    },
+    {
+      "path": "source/ktsa-logo-transparent.png",
+      "bytes": 1458626,
+      "sha256": "fd4169f8cbd7c369a48c2fc3c632f9c0221a5a1bb726d3450131cc5efae46758"
+    },
+    {
+      "path": "source/warning-original-layout.svg",
+      "bytes": 198981,
+      "sha256": "e34db241f65384e539817cd2e4dccc16f7e96fdcbffb734ac3998110c7259229"
+    },
+    {
+      "path": "source/google-fonts.css",
+      "bytes": 2030,
+      "sha256": "ae0165dcd6741f5d329a5642cf0d861f5896ead9950c167cb5b9836c6e544b63"
+    },
+    {
+      "path": "source/font_0.ttf",
+      "bytes": 48280,
+      "sha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+    },
+    {
+      "path": "source/font_1.ttf",
+      "bytes": 48308,
+      "sha256": "376427b5322148d8de1e03f263bcca4935a2d60ba71d9f94f4947ab664c711ae"
+    },
+    {
+      "path": "source/font_2.ttf",
+      "bytes": 48280,
+      "sha256": "b79a2ea7a38f33fd96a282fadb9ce97626bb0724a44d21075859f0e50239993a"
+    },
+    {
+      "path": "source/font_3.ttf",
+      "bytes": 48200,
+      "sha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+    },
+    {
+      "path": "source/font_4.ttf",
+      "bytes": 96200,
+      "sha256": "ed335894f8d954263675f7e457bf657374d8b7be629be4dc43aef97c309ad3ae"
+    },
+    {
+      "path": "source/font_5.ttf",
+      "bytes": 96300,
+      "sha256": "437dc9f921739a6893128fa4dfc299424951148475815a9a213a46457878c42b"
+    },
+    {
+      "path": "source/font_6.ttf",
+      "bytes": 96348,
+      "sha256": "68ed4be49ec7d32f07b42f9232dc01ca1df7a77be1d9b0731aac74db58235f34"
+    },
+    {
+      "path": "source/font_7.ttf",
+      "bytes": 96188,
+      "sha256": "ea1f264039fed13fd36e6d6f49fcae4fe7007def02cf2972b5c7f6d6f1349d06"
+    },
+    {
+      "path": "source/font_8.ttf",
+      "bytes": 96816,
+      "sha256": "a8291b05b2732801abdbbb6d06866c57431c3b990638462423e692151b5e0895"
+    },
+    {
+      "path": "source/asset_manifest.json",
+      "bytes": 1910,
+      "sha256": "efeffc737f51d771a83ea559cbe13472ab6e07ab0b5beef5cf43d8004ac9bc85"
+    },
+    {
+      "path": "source/public_source_audit.json",
+      "bytes": 6637,
+      "sha256": "25a34309f749c8b58acb9cd5261745319544d64d2afa150453984f65c016bf81"
+    }
+  ],
+  "documentation_files": [
+    "README_Portal.md",
+    "export_manifest.json",
+    "offline_static_audit.json"
+  ],
+  "exclude_from_package": [
+    "library_reference/**",
+    "source/app_original.js",
+    "source/inline_script_1.js"
+  ],
+  "validation": {
+    "preservation": {
+      "DEMO_identical": true,
+      "assessmentCatalog_identical": true,
+      "WEEKLY_SCHEDULE_identical": true,
+      "embedded_logo_identical": true,
+      "embedded_warning_layout_identical": true,
+      "embedded_font_files_identical": 9
+    },
+    "offline_network_dependencies": {
+      "network_transport_calls": 0,
+      "external_resource_attributes": 0,
+      "relative_asset_dependencies": 0,
+      "google_fonts_requests": 0,
+      "cloudflare_injection_removed": true
+    },
+    "javascript_syntax": "Lulus node --check pada binaan akhir; dilaporkan builder",
+    "interactive_browser_qa": {
+      "status": "lulus",
+      "checks": [
+        "Kesemua 10 menu dibuka",
+        "Pelajar ujian setempat ditambah dan kekal selepas muat semula",
+        "Menu lima pratonton peranan sepadan dengan peranan",
+        "Report card memaparkan logo",
+        "Draf surat amaran memaparkan SVG dan pengiraan 1/5 hari = 20%",
+        "Reset memulihkan 11 pelajar demo",
+        "Tiada ralat console domain aplikasi diperhatikan"
+      ],
+      "verification_method": "Pengujian interaktif oleh pengendali pelayar"
+    },
+    "audit_file": "offline_static_audit.json",
+    "independent_code_audit": {
+      "status": "lulus",
+      "checks": [
+        "Invariant simpanan setempat",
+        "Eksport/import JSON berulang (roundtrip)",
+        "Import rosak/tidak sah ditolak sebelum penulisan data",
+        "Pengendalian simpanan pelayar"
+      ],
+      "verification_method": "Pengujian Node berasingan dan semakan builder"
+    }
+  },
+  "local_features": {
+    "storage": "localStorage dalam pelayar/peranti ini",
+    "backup_json": true,
+    "import_json": true,
+    "reset_demo": true,
+    "role_previews": [
+      "teacher",
+      "parent",
+      "ppd",
+      "ppb",
+      "assessor_editor"
+    ],
+    "actual_server_auth_or_grants": false,
+    "actual_external_messaging": false,
+    "builder_confirmation": true
+  }
+}

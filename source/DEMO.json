@@ -1,0 +1,803 @@
+{
+  "students": [
+    {
+      "id": "s0",
+      "name": "Amir Hakim",
+      "no": "KTSA26-001",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s1",
+      "name": "Siti Hana",
+      "no": "KTSA26-002",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s2",
+      "name": "Tan Wei Jun",
+      "no": "KTSA26-003",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s3",
+      "name": "Adam Firdaus",
+      "no": "KTSA26-004",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s4",
+      "name": "Nur Alya",
+      "no": "KTSA26-005",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s5",
+      "name": "Danish Irfan",
+      "no": "KTSA26-006",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s6",
+      "name": "Haris Aiman",
+      "no": "KTSA26-007",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s7",
+      "name": "Sofea Maisarah",
+      "no": "KTSA26-008",
+      "batch": "Batch 1"
+    },
+    {
+      "id": "s8",
+      "name": "Arif Haziq",
+      "no": "KTSA26-009",
+      "batch": "Batch 2"
+    },
+    {
+      "id": "s9",
+      "name": "Iqbal Danish",
+      "no": "KTSA26-010",
+      "batch": "Batch 2"
+    },
+    {
+      "id": "s10",
+      "name": "Nadia Izzati",
+      "no": "KTSA26-011",
+      "batch": "Batch 2"
+    }
+  ],
+  "cus": [
+    {
+      "id": "CU01",
+      "name": "Three Phase Drawing",
+      "hours": 80,
+      "start": 3,
+      "end": 4
+    },
+    {
+      "id": "CU02",
+      "name": "Three Phase Wiring",
+      "hours": 240,
+      "start": 5,
+      "end": 10
+    },
+    {
+      "id": "CU03",
+      "name": "Three Phase System Maintenance",
+      "hours": 80,
+      "start": 11,
+      "end": 12
+    },
+    {
+      "id": "CU04",
+      "name": "Three Phase Motor System Installation",
+      "hours": 120,
+      "start": 13,
+      "end": 15
+    },
+    {
+      "id": "CU05",
+      "name": "Three Phase Wiring Testing and Commissioning",
+      "hours": 80,
+      "start": 16,
+      "end": 17
+    },
+    {
+      "id": "CU06",
+      "name": "Electrical Building Automation System Installation",
+      "hours": 120,
+      "start": 18,
+      "end": 20
+    },
+    {
+      "id": "CU07",
+      "name": "Electrical Installation & Maintenance Supervisory",
+      "hours": 80,
+      "start": 21,
+      "end": 22
+    }
+  ],
+  "results": [
+    {
+      "id": "r0-0",
+      "student": "s0",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 62,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r0-1",
+      "student": "s0",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 67,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r0-2",
+      "student": "s0",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 72,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r0-3",
+      "student": "s0",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 77,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "draft",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r1-0",
+      "student": "s1",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 69,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r1-1",
+      "student": "s1",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 74,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r1-2",
+      "student": "s1",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 79,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r1-3",
+      "student": "s1",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 84,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r2-0",
+      "student": "s2",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 76,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r2-1",
+      "student": "s2",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 81,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r2-2",
+      "student": "s2",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 86,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r2-3",
+      "student": "s2",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 91,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r3-0",
+      "student": "s3",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 83,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r3-1",
+      "student": "s3",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 88,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r3-2",
+      "student": "s3",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 93,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r3-3",
+      "student": "s3",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 64,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "draft",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r4-0",
+      "student": "s4",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 90,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r4-1",
+      "student": "s4",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 95,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r4-2",
+      "student": "s4",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 66,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r4-3",
+      "student": "s4",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 71,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r5-0",
+      "student": "s5",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 63,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r5-1",
+      "student": "s5",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 68,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r5-2",
+      "student": "s5",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 73,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r5-3",
+      "student": "s5",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 78,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r6-0",
+      "student": "s6",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 70,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r6-1",
+      "student": "s6",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 75,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r6-2",
+      "student": "s6",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 80,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r6-3",
+      "student": "s6",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 85,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "draft",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r7-0",
+      "student": "s7",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 77,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r7-1",
+      "student": "s7",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 82,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r7-2",
+      "student": "s7",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 87,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r7-3",
+      "student": "s7",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 92,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r8-0",
+      "student": "s8",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 84,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r8-1",
+      "student": "s8",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 89,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r8-2",
+      "student": "s8",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 94,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r8-3",
+      "student": "s8",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 65,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r9-0",
+      "student": "s9",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 91,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r9-1",
+      "student": "s9",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 62,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r9-2",
+      "student": "s9",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 67,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r9-3",
+      "student": "s9",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 72,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "draft",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r10-0",
+      "student": "s10",
+      "cu": "CU01",
+      "type": "Teori",
+      "title": "Lukisan skematik",
+      "score": 64,
+      "max": 100,
+      "date": "2026-10-05",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r10-1",
+      "student": "s10",
+      "cu": "CU02",
+      "type": "Amali",
+      "title": "Pemasangan pendawaian",
+      "score": 69,
+      "max": 100,
+      "date": "2026-10-10",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r10-2",
+      "student": "s10",
+      "cu": "CU03",
+      "type": "Teori",
+      "title": "Pemeriksaan sistem",
+      "score": 74,
+      "max": 100,
+      "date": "2026-10-15",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    },
+    {
+      "id": "r10-3",
+      "student": "s10",
+      "cu": "CU04",
+      "type": "Amali",
+      "title": "Litar kawalan motor",
+      "score": 79,
+      "max": 100,
+      "date": "2026-10-20",
+      "status": "published",
+      "comment": "",
+      "attempt": 1
+    }
+  ],
+  "attendance": [
+    {
+      "id": "a0",
+      "student": "s0",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a1",
+      "student": "s1",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a2",
+      "student": "s2",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a3",
+      "student": "s3",
+      "date": "2026-10-26",
+      "status": "Tidak Hadir"
+    },
+    {
+      "id": "a4",
+      "student": "s4",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a5",
+      "student": "s5",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a6",
+      "student": "s6",
+      "date": "2026-10-26",
+      "status": "Lewat"
+    },
+    {
+      "id": "a7",
+      "student": "s7",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a8",
+      "student": "s8",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a9",
+      "student": "s9",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    },
+    {
+      "id": "a10",
+      "student": "s10",
+      "date": "2026-10-26",
+      "status": "Hadir"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "student": "s0",
+      "cu": "CU04",
+      "body": "Kawalan motor semakin baik. Teruskan latihan membaca litar sebelum sesi amali.",
+      "visibility": "parent_visible",
+      "status": "published",
+      "date": "2026-10-26"
+    },
+    {
+      "id": "n2",
+      "student": "s3",
+      "cu": "CU02",
+      "body": "Semak semula sambungan terminal dalam sesi bimbingan.",
+      "visibility": "teacher_only",
+      "status": "draft",
+      "date": "2026-10-25"
+    }
+  ],
+  "plans": [
+    {
+      "id": "p1",
+      "student": "s3",
+      "title": "Latihan semula pendawaian",
+      "due": "2026-10-24",
+      "status": "in_progress",
+      "publication": "published"
+    }
+  ],
+  "skills": [],
+  "messages": [],
+  "links": [],
+  "acks": [],
+  "audit": [],
+  "settings": {
+    "start": "",
+    "hoursConfirmed": false
+  },
+  "demo": true
+}

@@ -1,0 +1,460 @@
+{
+  "CU01": {
+    "wa": [
+      "Prepare three phase drawing requirements.",
+      "Perform three phase drawing.",
+      "Propose three phase drawing paperwork."
+    ],
+    "items": [
+      {
+        "id": "CU01-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C01/KT(1/4)",
+        "name": "Keperluan Lukisan Elektrik Tiga Fasa",
+        "reference": "C01/KP(1/4)"
+      },
+      {
+        "id": "CU01-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C01/KT(2/4)",
+        "name": "Lukisan Susun Atur Elektrik Tiga Fasa",
+        "reference": "C01/KP(2/4)"
+      },
+      {
+        "id": "CU01-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C01/KT(3/4)",
+        "name": "Lukisan Skematik Elektrik Tiga Fasa",
+        "reference": "C01/KP(3/4)"
+      },
+      {
+        "id": "CU01-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C01/KT(4/4)",
+        "name": "Pembangunan Kertas Kerja Elektrik Tiga Fasa",
+        "reference": "C01/KP(4/4)"
+      },
+      {
+        "id": "CU01-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU01-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU01-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      }
+    ]
+  },
+  "CU02": {
+    "wa": [
+      "Prepare three phase wiring requirements.",
+      "Perform three phase wiring activities.",
+      "Carry out three phase distribution board installation."
+    ],
+    "items": [
+      {
+        "id": "CU02-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(1/7)",
+        "name": "Keperluan Pendawaian Tiga Fasa",
+        "reference": "C02/KP(1/7)"
+      },
+      {
+        "id": "CU02-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(2/7)",
+        "name": "Sistem Pendawaian Elektrik Tiga Fasa",
+        "reference": "C02/KP(2/7)"
+      },
+      {
+        "id": "CU02-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(3/7)",
+        "name": "Peralatan Kuasa dan Bahan Pendawaian",
+        "reference": "C02/KP(3/7)"
+      },
+      {
+        "id": "CU02-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(4/7)",
+        "name": "Aksesori Pembumian dan Penandaan Kabel",
+        "reference": "C02/KP(4/7)"
+      },
+      {
+        "id": "CU02-KT-5",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(5/7)",
+        "name": "Sistem Pembumian Elektrik Tiga Fasa",
+        "reference": "C02/KP(5/7)"
+      },
+      {
+        "id": "CU02-KT-6",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(6/7)",
+        "name": "Perangkap Kilat dan Sistem Bekalan Tiga Fasa",
+        "reference": "C02/KP(6/7)"
+      },
+      {
+        "id": "CU02-KT-7",
+        "type": "Kertas Tugasan",
+        "code": "C02/KT(7/7)",
+        "name": "Pemasangan Papan Agihan dan Pengujian Pendawaian Tiga Fasa",
+        "reference": "C02/KP(7/7)"
+      },
+      {
+        "id": "CU02-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU02-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU02-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      }
+    ]
+  },
+  "CU03": {
+    "wa": [
+      "Prepare maintenance work requirement.",
+      "Perform maintenance work.",
+      "Prepare maintenance work report."
+    ],
+    "items": [
+      {
+        "id": "CU03-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C03/KT(1/4)",
+        "name": "Keperluan Penyenggaraan Sistem Elektrik Tiga Fasa",
+        "reference": "C03/KP(1/4)"
+      },
+      {
+        "id": "CU03-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C03/KT(2/4)",
+        "name": "Kaedah Penyenggaraan Sistem Elektrik Tiga Fasa",
+        "reference": "C03/KP(2/4)"
+      },
+      {
+        "id": "CU03-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C03/KT(3/4)",
+        "name": "Jenis Kerosakan Sistem Elektrik Tiga Fasa",
+        "reference": "C03/KP(3/4)"
+      },
+      {
+        "id": "CU03-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C03/KT(4/4)",
+        "name": "Kertas Penerangan & Tugasan 4/4",
+        "reference": "C03/KP(4/4)"
+      },
+      {
+        "id": "CU03-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU03-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU03-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      }
+    ]
+  },
+  "CU04": {
+    "wa": [
+      "Prepare three phase motor system installation requirements.",
+      "Carry out three phase motor installation and termination.",
+      "Carry out three phase motor control installation.",
+      "Test three phase motor and motor control functionalities."
+    ],
+    "items": [
+      {
+        "id": "CU04-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C04/KT(1/5)",
+        "name": "Keperluan Kawalan Motor Elektrik Tiga Fasa",
+        "reference": "C04/KP(1/5)"
+      },
+      {
+        "id": "CU04-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C04/KT(2/5)",
+        "name": "Pemasangan Motor Elektrik Tiga Fasa",
+        "reference": "C04/KP(2/5)"
+      },
+      {
+        "id": "CU04-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C04/KT(3/5)",
+        "name": "Pemasangan Litar Kawalan Motor Elektrik Tiga Fasa",
+        "reference": "C04/KP(3/5)"
+      },
+      {
+        "id": "CU04-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C04/KT(4/5)",
+        "name": "Tamatan Pendawaian Kawalan Motor Elektrik Tiga Fasa",
+        "reference": "C04/KP(4/5)"
+      },
+      {
+        "id": "CU04-KT-5",
+        "type": "Kertas Tugasan",
+        "code": "C04/KT(5/5)",
+        "name": "Pengujian Kawalan Motor Tiga Fasa",
+        "reference": "C04/KP(5/5)"
+      },
+      {
+        "id": "CU04-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU04-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU04-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      }
+    ]
+  },
+  "CU05": {
+    "wa": [
+      "Prepare three phase electrical system testing and commissioning requirements.",
+      "Perform three phase electrical system testing.",
+      "Perform three phase electrical system commissioning."
+    ],
+    "items": [
+      {
+        "id": "CU05-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C05/KT(1/4)",
+        "name": "Keperluan Pengujian dan Pengesahan Sistem Elektrik Tiga Fasa",
+        "reference": "C05/KP(1/4)"
+      },
+      {
+        "id": "CU05-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C05/KT(2/4)",
+        "name": "Kaedah Pengujian Sistem Elektrik Tiga Fasa",
+        "reference": "C05/KP(2/4)"
+      },
+      {
+        "id": "CU05-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C05/KT(3/4)",
+        "name": "Pengujian Sistem Elektrik Tiga Fasa",
+        "reference": "C05/KP(3/4)"
+      },
+      {
+        "id": "CU05-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C05/KT(4/4)",
+        "name": "Pengesahan Sistem Elektrik Tiga Fasa",
+        "reference": "C05/KP(4/4)"
+      },
+      {
+        "id": "CU05-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU05-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU05-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      },
+      {
+        "id": "CU05-KK-1",
+        "type": "Kertas Kerja",
+        "code": "C05/KK(1/2)",
+        "name": "Laksana Pengujian Pepasangan Pendawaian Elektrik Tiga Fasa"
+      },
+      {
+        "id": "CU05-KK-2",
+        "type": "Kertas Kerja",
+        "code": "C05/KK(2/2)",
+        "name": "Laksana Pengujian Sistem Kawalan Motor Tiga Fasa"
+      }
+    ]
+  },
+  "CU06": {
+    "wa": [
+      "Prepare electrical BAS installation requirement.",
+      "Produce electrical BAS schematic drawing.",
+      "Install electrical BAS system.",
+      "Perform electrical BAS device programming.",
+      "Perform electrical BAS system testing and commissioning."
+    ],
+    "items": [
+      {
+        "id": "CU06-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C06/KT(1/5)",
+        "name": "Persediaan Keperluan BAS",
+        "reference": "C06/KP(1/5)"
+      },
+      {
+        "id": "CU06-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C06/KT(2/5)",
+        "name": "Keperluan Perkakasan Bahan BAS",
+        "reference": "C06/KP(2/5)"
+      },
+      {
+        "id": "CU06-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C06/KT(3/5)",
+        "name": "Tatacara Pengaturan Peranti BAS",
+        "reference": "C06/KP(3/5)"
+      },
+      {
+        "id": "CU06-KT-4",
+        "type": "Kertas Tugasan",
+        "code": "C06/KT(4/5)",
+        "name": "Tatacara Pengujian BAS",
+        "reference": "C06/KP(4/5)"
+      },
+      {
+        "id": "CU06-KT-5",
+        "type": "Kertas Tugasan",
+        "code": "C06/KT(5/5)",
+        "name": "Pengesahan Laporan BAS (Pentauliahan dan Laporan BAS)",
+        "reference": "C06/KP(5/5)"
+      },
+      {
+        "id": "CU06-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU06-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU06-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      },
+      {
+        "id": "CU06-KK-1",
+        "type": "Kertas Kerja",
+        "code": "C06/KK(1/3)",
+        "name": "Sedia Keperluan Pemasangan BAS"
+      },
+      {
+        "id": "CU06-KK-2",
+        "type": "Kertas Kerja",
+        "code": "C06/KK(2/3)",
+        "name": "Laksana Pemasangan Peranti dan Pendawaian Building Automation System (BAS)"
+      },
+      {
+        "id": "CU06-KK-3",
+        "type": "Kertas Kerja",
+        "code": "C06/KK(3/3)",
+        "name": "Buat Program Litar BAS"
+      }
+    ]
+  },
+  "CU07": {
+    "wa": [
+      "Prepare project costing.",
+      "Supervise safety and health practice.",
+      "Supervise work progress."
+    ],
+    "items": [
+      {
+        "id": "CU07-KT-1",
+        "type": "Kertas Tugasan",
+        "code": "C07/KT(1/3)",
+        "name": "Persediaan Anggaran Projek",
+        "reference": "C07/KP(1/3)"
+      },
+      {
+        "id": "CU07-KT-2",
+        "type": "Kertas Tugasan",
+        "code": "C07/KT(2/3)",
+        "name": "Pelaksanaan Langkah Keselamatan dan Kesihatan Pekerja",
+        "reference": "C07/KP(2/3)"
+      },
+      {
+        "id": "CU07-KT-3",
+        "type": "Kertas Tugasan",
+        "code": "C07/KT(3/3)",
+        "name": "Laporan Kemajuan Kerja, Teknik Komunikasi dan Pembentangan Laporan",
+        "reference": "C07/KP(3/3)"
+      },
+      {
+        "id": "CU07-Q-1",
+        "type": "Kuiz",
+        "code": "1/1",
+        "name": "Kuiz"
+      },
+      {
+        "id": "CU07-PP-1",
+        "type": "Penilaian Pengetahuan",
+        "code": "1/1",
+        "name": "Penilaian Pengetahuan"
+      },
+      {
+        "id": "CU07-PS-1",
+        "type": "Penilaian Prestasi",
+        "code": "1/1",
+        "name": "Penilaian Prestasi"
+      },
+      {
+        "id": "CU07-KK-1",
+        "type": "Kertas Kerja",
+        "code": "C07/KK(1/2)",
+        "name": "Laksana Anggaran Kos Perbelanjaan Projek"
+      },
+      {
+        "id": "CU07-KK-2",
+        "type": "Kertas Kerja",
+        "code": "C07/KK(2/2)",
+        "name": "Laksana Taklimat Keselamatan dan Laporan Kerja"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1712 @@
+[
+  {
+    "week": 1,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "afternoon": "CORE ABILITY Z-009-3:2015 TAHAP 3",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE DRAWING (CU1) TEORI",
+        "afternoon": "THREE PHASE DRAWING (CU1) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE DRAWING (CU1) TEORI",
+        "afternoon": "THREE PHASE DRAWING (CU1) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE DRAWING (CU1) TEORI",
+        "afternoon": "THREE PHASE DRAWING (CU1) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE DRAWING (CU1) AMALI",
+        "afternoon": "THREE PHASE DRAWING (CU1) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) TEORI",
+        "afternoon": "THREE PHASE WIRING (CU2) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 9,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 10,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING (CU2) AMALI",
+        "afternoon": "THREE PHASE WIRING (CU2) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 11,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 12,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "afternoon": "THREE PHASE SYSTEM MAINTENANCE (CU3) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 13,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) TEORI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 14,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 15,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "afternoon": "THREE PHASE MOTOR SYSTEM INSTALLATION (CU4) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 16,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 17,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "afternoon": "THREE PHASE WIRING TESTING AND COMMISSIONING (CU5) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 18,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) TEORI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 19,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 20,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "afternoon": "ELECTRICAL BUILDING AUTOMATION SYSTEM INSTALLATION (CU6) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 21,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) TEORI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 22,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "afternoon": "ELECTRICAL INSTALLATION & MAINTENANCE SUPERVISORY (CU7) AMALI",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 23,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 24,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 1.30 (SLOT 1)",
+        "breakTime": "1.30 – 2.30",
+        "afternoonTime": "2.30 – 5.45 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "MODUL TVET",
+        "afternoon": "MODUL TVET",
+        "morningTime": "8.30 – 12.30 (SLOT 1)",
+        "breakTime": "12.30 – 2.30",
+        "afternoonTime": "2.30 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 25,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 26,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 27,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 28,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 29,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 30,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 31,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 32,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 33,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 34,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 35,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 36,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "LATIHAN INDUSTRI",
+        "afternoon": "LATIHAN INDUSTRI",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 37,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "afternoon": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "afternoon": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "afternoon": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "afternoon": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "afternoon": "ULANGKAJI PELAJARAN/PERSIAPAN PORT FOLIO TAHAP 3",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  },
+  {
+    "week": 38,
+    "days": [
+      {
+        "day": "ISNIN",
+        "morning": "PEPERIKSAAN AKHIR",
+        "afternoon": "PEPERIKSAAN AKHIR",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "SELASA",
+        "morning": "PEPERIKSAAN AKHIR",
+        "afternoon": "PEPERIKSAAN AKHIR",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "RABU",
+        "morning": "PEPERIKSAAN AKHIR",
+        "afternoon": "PEPERIKSAAN AKHIR",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "KHAMIS",
+        "morning": "PEPERIKSAAN AKHIR",
+        "afternoon": "PEPERIKSAAN AKHIR",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      },
+      {
+        "day": "JUMAAT",
+        "morning": "PEPERIKSAAN AKHIR",
+        "afternoon": "PEPERIKSAAN AKHIR",
+        "morningTime": "8.30 – 1.00 (SLOT 1)",
+        "breakTime": "1.00 – 2.00",
+        "afternoonTime": "2.00 – 5.30 (SLOT 2)"
+      }
+    ]
+  }
+]

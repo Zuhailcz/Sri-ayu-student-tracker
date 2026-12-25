@@ -1,0 +1,62 @@
+[
+  {
+    "name": "font_0.ttf",
+    "bytes": 48280,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf"
+  },
+  {
+    "name": "font_1.ttf",
+    "bytes": 48308,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAkJxhTg.ttf"
+  },
+  {
+    "name": "font_2.ttf",
+    "bytes": 48280,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAfJthTg.ttf"
+  },
+  {
+    "name": "font_3.ttf",
+    "bytes": 48200,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf"
+  },
+  {
+    "name": "font_4.ttf",
+    "bytes": 96200,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf"
+  },
+  {
+    "name": "font_5.ttf",
+    "bytes": 96300,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf"
+  },
+  {
+    "name": "font_6.ttf",
+    "bytes": 96348,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf"
+  },
+  {
+    "name": "font_7.ttf",
+    "bytes": 96188,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf"
+  },
+  {
+    "name": "font_8.ttf",
+    "bytes": 96816,
+    "content_type": "font/ttf",
+    "url": "https://fonts.gstatic.com/s/manrope/v23/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_F.ttf"
+  },
+  {
+    "name": "warning-original-layout.svg",
+    "bytes": 198981,
+    "content_type": "image/svg+xml",
+    "url": "https://sri-ayu-progress.zuhailc15.chatgpt.site/assets/warning-original-layout.svg?v=60"
+  }
+]

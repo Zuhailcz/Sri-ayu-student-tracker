@@ -1,0 +1,157 @@
+{
+  "DEMO_identical": true,
+  "assessmentCatalog_identical": true,
+  "WEEKLY_SCHEDULE_identical": true,
+  "main_file_bytes": 3355822,
+  "main_file_sha256": "5ff29f363966cbde52dcd5caab6e0074ef8e76c8ba058dcefb6080c04dda7e01",
+  "dom_resource_refs": [
+    {
+      "tag": "link",
+      "attr": "href",
+      "value": ""
+    },
+    {
+      "tag": "link",
+      "attr": "href",
+      "value": ""
+    },
+    {
+      "tag": "a",
+      "attr": "href",
+      "value": "#teacher"
+    },
+    {
+      "tag": "img",
+      "attr": "src",
+      "value": ""
+    },
+    {
+      "tag": "a",
+      "attr": "href",
+      "value": "#teacher"
+    },
+    {
+      "tag": "img",
+      "attr": "src",
+      "value": ""
+    },
+    {
+      "tag": "a",
+      "attr": "href",
+      "value": "#files"
+    },
+    {
+      "tag": "a",
+      "attr": "href",
+      "value": "#teacher"
+    },
+    {
+      "tag": "a",
+      "attr": "href",
+      "value": "#parent"
+    },
+    {
+      "tag": "img",
+      "attr": "src",
+      "value": ""
+    }
+  ],
+  "url_literal_counts": {
+    "https://sri-ayu-progress.zuhailc15.chatgpt.site/": 2,
+    "http://www.w3.org/2000/svg": 1
+  },
+  "network_api_occurrences": {
+    "fetch(": 0,
+    "XMLHttpRequest": 0,
+    "WebSocket": 0,
+    "EventSource": 0,
+    "sendBeacon": 0,
+    "/api/state": 0,
+    "/cdn-cgi": 0,
+    "__CF": 0,
+    "fonts.googleapis": 0,
+    "fonts.gstatic": 0,
+    "@import": 0,
+    "serviceWorker": 0
+  },
+  "external_resource_attrs": [],
+  "relative_asset_refs": [],
+  "font_data_uri_count": 9,
+  "data_uri_mime_counts": {
+    "font/ttf": 9,
+    "image/png": 1,
+    "image/svg+xml": 1
+  },
+  "embedded_image_verification": {
+    "logo": {
+      "decoded_bytes": 1458626,
+      "matches_source": true,
+      "expected": "ktsa-logo-transparent.png"
+    },
+    "warning": {
+      "decoded_bytes": 198981,
+      "matches_source": true,
+      "expected": "warning-original-layout.svg"
+    }
+  },
+  "embedded_font_verification": [
+    {
+      "file": "font_0.ttf",
+      "matches_source": true,
+      "bytes": 48280
+    },
+    {
+      "file": "font_1.ttf",
+      "matches_source": true,
+      "bytes": 48308
+    },
+    {
+      "file": "font_2.ttf",
+      "matches_source": true,
+      "bytes": 48280
+    },
+    {
+      "file": "font_3.ttf",
+      "matches_source": true,
+      "bytes": 48200
+    },
+    {
+      "file": "font_4.ttf",
+      "matches_source": true,
+      "bytes": 96200
+    },
+    {
+      "file": "font_5.ttf",
+      "matches_source": true,
+      "bytes": 96300
+    },
+    {
+      "file": "font_6.ttf",
+      "matches_source": true,
+      "bytes": 96348
+    },
+    {
+      "file": "font_7.ttf",
+      "matches_source": true,
+      "bytes": 96188
+    },
+    {
+      "file": "font_8.ttf",
+      "matches_source": true,
+      "bytes": 96816
+    }
+  ],
+  "script_blocks": [
+    {
+      "attributes": " type=\"application/json\" id=\"local-embedded-assets\"",
+      "chars": 2210216
+    },
+    {
+      "attributes": "",
+      "chars": 212363
+    }
+  ],
+  "status": "Lulus; binaan akhir dibekukan",
+  "checked_date": "2026-12-25",
+  "timezone": "Asia/Kuala_Lumpur"
+}

@@ -1,0 +1,14 @@
+# Fail sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fail editor dan sementara
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+
+# Sandaran JSON yang dieksport melalui menu Fail & data
+Sri_Ayu_Data_*.json
